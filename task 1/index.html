@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Interactive Website Development</title>
+        <link rel="preconnect"
+    href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+        <style>
+            *{
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+            body{
+                font-family: 'Poppins', sans-serif;
+                background: linear-gradient(135deg, #ffe5ec, #e0f2fe);
+                min-height: 100vh;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                padding: 30px;
+            }
+            .container{
+                max-width: 900px;
+                width: 100%;
+                background: white;
+                padding: 45px;
+                border-radius: 25px;
+                box-shadow: 0 15px 25px rgba(0, 0, 0, 0.15);
+                text-align: center;
+            }
+            h1{
+                color: #d63384;
+                font-size: 40px;
+                margin-bottom: 10px;
+            }
+            h2{
+                color: #333;
+                font-size: 25px;
+                margin-bottom: 25px 0 15px;
+            }
+            p{
+                color: #555;
+                font-size: 17px;
+                line-height: 1.8;
+                margin-bottom: 15px;
+            }
+            .website-image{
+                display: block;
+                width: 300px;
+                height: 180px;
+                object-fit: cover;
+                margin: 25px auto;
+                border-radius: 12px;  
+            }
+            .btn{
+                display: inline-block;
+                margin-top: 15px;
+                padding: 12px 28px;
+                background: #d63384;
+                color: white;
+                font-weight: 600;
+                border-radius: 8px;
+                text-decoration: none;
+                transition: background 0.3s ease;
+            }
+            .btn:hover{
+                background: #a61e62;
+                transform: translateY(-3px);
+            }
+            footer{
+                margin-top: 30px;
+                font-size: 14px;
+                color: #888;
+            }
+            @media (max-width: 600px) {
+                .container{
+                    padding: 25px;
+            }
+            h1{
+                font-size: 30px;
+            }
+            h2{
+                font-size: 22px;
+            }
+            p{
+                font-size: 15px;
+            }
+            .website-image{
+                height: 200px;
+            }
+        }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>Welcome to Interactive Website Development</h1>
+            <h2>Welcome to My Website</h2>
+            <p>Hello! Welcome to my first interactive website. this webpage demonstrates the basic structure of HTML along with attractive CSS styling.</p>
+            <img
+            class="website-image"
+            src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80"
+            alt="Web Development"
+            >
+                <h2>About web development</h2>
+                <p>
+                web development involves creating websites using technologies such as HTML, CSS, and Javascript. HTML provides the structure, CSS provides the design, and javascript adds interactivity.
+                </p>
+                <a href="#" class="btn">Explore More</a>
+                <footer>
+                    2026 My Interactive Website
+                </footer>
+        </div>
+    </body>
+</html>
