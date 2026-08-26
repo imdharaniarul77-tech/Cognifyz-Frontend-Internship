@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 5 | API Integration</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            COGNIFYZ
+        </div>
+        <div>
+            <p class="tag">TASK 05 • LEVEL 3</p>
+            <h1>API Integration</h1>
+            <p>
+                Fetching dynamic data from an external API
+            </p>
+        </div>
+    </header>
+    <nav>
+        <a href="#" class="active">Users</a>
+        <a href="https://jsonplaceholder.typicode.com/"
+           target="_blank">
+            API Source
+        </a>
+    </nav>
+    <main>
+        <section class="hero">
+            <div>
+                <span class="badge">
+                    JSONPLACEHOLDER API
+                </span>
+                <h2>
+                    Dynamic Data,
+                    <span>Real Interaction.</span>
+                </h2>
+                <p>
+                    This webpage uses JavaScript's fetch()
+                    method to retrieve user information from
+                    a public API and display it dynamically.
+                </p>
+                <button id="loadButton">
+                    Load Users
+                </button>
+            </div>
+            <div class="api-box">
+                <div class="api-icon">⚡</div>
+                <h3>API Connected</h3>
+                <p>
+                    GET /users
+                </p>
+                <span>
+                    JSON Data
+                </span>
+            </div>
+        </section>
+        <section class="users-section">
+            <div class="section-heading">
+                <div>
+                    <p class="small-title">
+                        FETCHED DATA
+                    </p>
+                    <h2>User Directory</h2>
+                </div>
+                <span id="status">
+                    Ready to load
+                </span>
+            </div>
+            <div id="loading" class="loading hidden">
+                Loading users...
+            </div>
+            <div id="error" class="error hidden">
+                Unable to fetch data.
+            </div>
+            <div id="users" class="users-grid"></div>
+        </section>
+    </main>
+    <footer>
+        <div>
+            <strong>API INTEGRATION</strong>
+            <p>
+                Cognifyz Technologies • Frontend Internship
+            </p>
+        </div>
+        <p>
+            Task 5
+        </p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
