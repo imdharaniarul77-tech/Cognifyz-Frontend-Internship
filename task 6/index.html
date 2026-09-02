@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 6 - Form Styling & Validation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="brand">
+                <span class="brand-dot"></span>
+                <span>Cognifyz</span>
+            </div>
+            <p class="task-label">LEVEL 3 • TASK 6</p>
+            <h1>Registration Form</h1>
+
+            <p>
+                Create your account by completing the form below.
+                All fields are validated before submission.
+            </p>
+        </header>
+        <!-- Form Card -->
+        <section class="form-card">
+
+            <div class="form-title">
+                <h2>Personal Details</h2>
+                <p>Please enter your information carefully.</p>
+            </div>
+            <form id="registrationForm" novalidate>
+
+                <!-- Name -->
+                <div class="form-group">
+                    <label for="fullName">
+                        Full Name <span class="required">*</span>
+                    </label>
+                    <input
+                        type="text"
+                        id="fullName"
+                        name="fullName"
+                        placeholder="Enter your full name"
+                    >
+                    <small id="nameError" class="error-message"></small>
+                </div>
+                <!-- Email -->
+                <div class="form-group">
+                    <label for="email">
+                        Email Address <span class="required">*</span>
+                    </label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="example@email.com"
+                    >
+                    <small id="emailError" class="error-message"></small>
+                </div>
+                <!-- Phone -->
+                <div class="form-group">
+                    <label for="phone">
+                        Phone Number <span class="required">*</span>
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="Enter 10-digit phone number"
+                        maxlength="10"
+                    >
+                    <small id="phoneError" class="error-message"></small>
+                </div>
+                <!-- Password Row -->
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="password">
+                            Password <span class="required">*</span>
+                        </label>
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Minimum 8 characters"
+                        >
+                        <small id="passwordError" class="error-message"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="confirmPassword">
+                            Confirm Password <span class="required">*</span>
+                        </label>
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            name="confirmPassword"
+                            placeholder="Re-enter password"
+                        >
+                        <small id="confirmPasswordError" class="error-message"></small>
+                    </div>
+                </div>
+                <!-- Subject -->
+                <div class="form-group">
+                    <label for="subject">
+                        Subject <span class="required">*</span>
+                    </label>
+                    <select id="subject" name="subject">
+                        <option value="">
+                            Select a subject
+                        </option>
+                        <option value="frontend">
+                            Frontend Development
+                        </option>
+                        <option value="javascript">
+                            JavaScript
+                        </option>
+                        <option value="api">
+                            API Integration
+                        </option>
+                        <option value="other">
+                            Other
+                        </option>
+                    </select>
+                    <small id="subjectError" class="error-message"></small>
+                </div>
+                <!-- Message -->
+                <div class="form-group">
+                    <label for="message">
+                        Message <span class="required">*</span>
+                    </label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        placeholder="Write your message here..."
+                    ></textarea>
+                    <div class="character-count">
+                        <span id="charCount">0</span> / 200 characters
+                    </div>
+                    <small id="messageError" class="error-message"></small>
+                </div>
+                <!-- Terms -->
+                <div class="terms-group">
+                    <label class="checkbox-label">
+                        <input
+                            type="checkbox"
+                            id="terms"
+                            name="terms"
+                        >
+                        <span>
+                            I agree to the terms and conditions.
+                        </span>
+                    </label>
+                    <small id="termsError" class="error-message"></small>
+                </div>
+                <button
+                    type="submit"
+                    class="submit-btn"
+                >
+                    Submit Form
+                </button>
+                <div
+                    id="successMessage"
+                    class="success-message hidden"
+                >
+                    ✓ Form submitted successfully!
+                    Thank you for registering.
+                </div>
+            </form>
+        </section>
+        <section class="info-section">
+            <div class="info-card">
+                <div class="info-icon">✓</div>
+                <div>
+                    <h3>Client-Side Validation</h3>
+                    <p>
+                        Your information is checked before the form
+                        can be submitted.
+                    </p>
+                </div>
+            </div>
+            <div class="info-card">
+                <div class="info-icon aqua">!</div>
+                <div>
+                    <h3>Required Fields</h3>
+                    <p>
+                        Fields marked with
+                        <span class="required">*</span>
+                        must be completed.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <footer>
+            <p>
+                Task 6 • Form Styling and Validation
+            </p>
+            <p>
+                Frontend Development Internship
+            </p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
