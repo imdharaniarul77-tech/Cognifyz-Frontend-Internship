@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 8 | CSS Preprocessing</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <a href="#home" class="logo">
+                    <span>✦</span> StyleCraft
+                </a>
+                <div class="nav-links">
+                    <a href="#home" class="active">Home</a>
+                    <a href="#features">Features</a>
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <span class="badge">
+                        TASK 8 • SASS
+                    </span>
+                    <h1>
+                        Build Beautiful
+                        <span>Styles Faster.</span>
+                    </h1>
+                    <p>
+                        Explore the power of CSS preprocessing with
+                        Sass variables, nesting, mixins and reusable
+                        components.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#features" class="btn primary-btn">
+                            Explore Features
+                        </a>
+                        <a href="#about" class="btn secondary-btn">
+                            Learn More
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-card">
+                    <div class="code-window">
+                        <div class="window-header">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <div class="code-content">
+                            <p>
+                                <span class="pink">$primary</span>:
+                                <span class="green">#8E44AD</span>;
+                            </p>
+                            <p>
+                                <span class="pink">.card</span> {
+                            </p>
+                            <p class="indent">
+                                color:
+                                <span class="green">$primary</span>;
+                            </p>
+                            <p class="indent">
+                                padding: 20px;
+                            </p>
+                            <p>
+                                }
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="features" class="features section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-label">
+                        SASS FEATURES
+                    </span>
+                    <h2>
+                        Write Better CSS
+                    </h2>
+                    <p>
+                        Sass makes stylesheets cleaner, reusable
+                        and easier to maintain.
+                    </p>
+                </div>
+                <div class="feature-grid">
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                        </div>
+                        <h3>
+                            Variables
+                        </h3>
+                        <p>
+                            Store colors, fonts and spacing values
+                            in reusable Sass variables.
+                        </p>
+                        <span class="card-link">
+                            Reusable styles →
+                        </span>
+                    </article>
+                    <article class="feature-card featured">
+                        <div class="feature-icon">
+                        </div>
+                        <h3>
+                            Nesting
+                        </h3>
+                        <p>
+                            Organize related selectors with clean
+                            and readable nested styles.
+                        </p>
+                        <span class="card-link">
+                            Cleaner code →
+                        </span>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                        </div>
+                        <h3>
+                            Mixins
+                        </h3>
+                        <p>
+                            Create reusable groups of CSS properties
+                            and apply them wherever needed.
+                        </p>
+                        <span class="card-link">
+                            Work smarter →
+                        </span>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section id="about" class="about section">
+            <div class="container about-content">
+                <div class="about-info">
+                    <span class="section-label">
+                        ABOUT THE PROJECT
+                    </span>
+                    <h2>
+                        Why Use Sass?
+                    </h2>
+                    <p>
+                        Sass extends CSS with powerful features that
+                        improve organization, reusability and
+                        maintainability.
+                    </p>
+                    <div class="progress-area">
+                        <div class="progress-title">
+                            <span>Sass Development</span>
+                            <strong>90%</strong>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="benefits">
+                    <div class="benefit">
+                        <span>✓</span>
+                        <div>
+                            <h4>Better Organization</h4>
+                            <p>Keep your styles structured and readable.</p>
+                        </div>
+                    </div>
+                    <div class="benefit">
+                        <span>✓</span>
+                        <div>
+                            <h4>Code Reusability</h4>
+                            <p>Reuse variables, mixins and components.</p>
+                        </div>
+                    </div>
+                    <div class="benefit">
+                        <span>✓</span>
+                        <div>
+                            <h4>Easy Maintenance</h4>
+                            <p>Make global design changes quickly.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="contact" class="contact section">
+            <div class="container">
+                <div class="contact-card">
+                    <div class="section-heading">
+                        <span class="section-label">
+                            GET IN TOUCH
+                        </span>
+                        <h2>
+                            Contact Us
+                        </h2>
+                        <p>
+                            Have a project in mind? Send us a message.
+                        </p>
+                    </div>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">
+                                Name
+                            </label>
+                            <input
+                                type="text"
+                                id="name"
+                                placeholder="Enter your name"
+                            >
+                            <small id="nameError"></small>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">
+                                Email
+                            </label>
+                            <input
+                                type="email"
+                                id="email"
+                                placeholder="Enter your email"
+                            >
+                            <small id="emailError"></small>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">
+                                Message
+                            </label>
+                            <textarea
+                                id="message"
+                                rows="5"
+                                placeholder="Write your message..."
+                            ></textarea>
+                            <small id="messageError"></small>
+                        </div>
+                        <button
+                            type="submit"
+                            class="btn primary-btn submit-btn"
+                        >
+                            Send Message
+                        </button>
+                        <div
+                            id="successMessage"
+                            class="success-message"
+                        >
+                            ✓ Message submitted successfully!
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    StyleCraft
+                </div>
+                <p>
+                    Task 8 • Introduction to CSS Preprocessing
+                </p>
+                <p>
+                    © 2026 All Rights Reserved
+                </p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
